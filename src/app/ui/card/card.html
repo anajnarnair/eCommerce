@@ -1,0 +1,8 @@
+<div class="card" style="width: 18rem;">
+  <img src="{{proData.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{proData.title}}</h5>
+    <p class="card-text"> {{proData.price}}</p>
+    <a [routerLink]="['/single-page',proData.id]" class="btn btn-warning">Buy</a>
+  </div>
+</div>
